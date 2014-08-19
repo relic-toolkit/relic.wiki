@@ -8,7 +8,7 @@
  * Added new random number generators.
  * Added input/output support for many modules.
  * Expanded coverage of PC module.
- * Uncountable bug fixed and minor polishing.
+ * Uncountable bugfixes and minor polishing.
 
 ### Release 0.3.5
  * Fixed installation support.
