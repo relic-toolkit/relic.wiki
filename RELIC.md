@@ -26,11 +26,11 @@ RELIC is being used as the main cryptography implementation of the [TinyPBC](htt
 
 If you use RELIC, please cite using the template below:
 
-`@misc{relic-toolkit,
-  `author = {D. F. Aranha and C. P. L. Gouv\^{e}a},
-  `title = {{RELIC is an Efficient LIbrary for Cryptography}},
-  `howpublished = {\url{https://github.com/relic-toolkit/relic}},
-}`
+    @misc{relic-toolkit,
+        author = {D. F. Aranha and C. P. L. Gouv\^{e}a},
+        title = {{RELIC is an Efficient LIbrary for Cryptography}},
+        howpublished = {\url{https://github.com/relic-toolkit/relic}},
+    }`
 
 ### Licensing
 
