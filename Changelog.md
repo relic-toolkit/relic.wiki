@@ -1,4 +1,4 @@
-## Release 0.3.5
+### Release 0.3.5
  * Fixed installation support.
  * Added partial const-correctness across the library.
  * Added support for simultaneous linking of multiple libraries.
@@ -7,7 +7,7 @@
  * Removed support for hyperelliptic supersingular curves, due to the same reason.
  * As always, plenty of polishing and bug fixes.
 
-## Release 0.3.4
+### Release 0.3.4
  * Added constant-time comparisons for verifying digital signatures.
  * Added support for Android and updated support for Windows.
  * Added explicit library context to make library thread-friendlier and support multiple configurations.
@@ -36,7 +36,7 @@
  * Added ECMQV protocol.
  * Fixed MANY bugs and memory leaks.
 
-## Release 0.3.0
+### Release 0.3.0
 
  * Faster pairings over BN curves using lazy reduction (more to come on 0.3.1!).
  * First bits of ternary field arithmetic and time-space trade-offs for computing fixed powers of binary fields.
@@ -53,25 +53,25 @@
 
  * Updated the TinyPBC AVR profile and released the arithmetic backend for fast binary field arithmetic and fast pairing computation on AVR devices.
 
-## Release 0.2.1
+### Release 0.2.1
 
  * Added a new faster memory allocator called AUTO. It is now the default and will replace the STACK allocator in the next releases.
  * Several bugs fixed.
 
-## Release 0.2.0
+### Release 0.2.0
 
  * Added support for prime fields and standard NIST curves over prime fields.
  * Added support for Barreto-Naehrig pairing-friendly curves and the R-ate pairing.
  * Added an abstraction layer so that protocols can be implemented over a generic pairing e : G_1 x G_2 -> G_T.
 
-## Release 0.1.2
+### Release 0.1.2
 
  * Fixed several OSX-only bugs.
 
-## Release 0.1.1
+### Release 0.1.1
 
  * Included support for TinyPBC targets.
 
-## Release 0.1.0
+### Release 0.1.0
 
  * Initial release supporting multi-precision arithmetic, binary fields, NIST binary curves and the nT pairing over supersingular curves.
