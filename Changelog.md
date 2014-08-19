@@ -1,3 +1,15 @@
+### Release 0.4.0
+ * Extended const-correctness to arithmetic backends.
+ * Improve side-channel resistance of some algorithms.
+ * Refactored extension field arithmetic.
+ * Refactored support for Koblitz and other curves with endomorphisms.
+ * Removed support for supersingular binary curves.
+ * Improved multithreading support.
+ * Added new random number generators.
+ * Added input/output support for many modules.
+ * Expanded coverage of PC module.
+ * Uncountable bug fixed and minor polishing.
+
 ### Release 0.3.5
  * Fixed installation support.
  * Added partial const-correctness across the library.
