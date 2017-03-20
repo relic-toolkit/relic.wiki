@@ -1,4 +1,4 @@
-# Building the library
+## Requirements
 
 The build process requires the [CMake](http://www.cmake.org/) cross-platform build system. This should make RELIC available in all platforms supported by CMake.
 
