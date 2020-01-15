@@ -1,10 +1,10 @@
 ## Requirements
 
-The build process requires the [CMake](http://www.cmake.org/) cross-platform build system. This should make RELIC available in all platforms supported by CMake.
+The build process requires the [CMake](http://www.cmake.org/) cross-platform build system. This should make RELIC available in all platforms supported by CMake. Depending on the configuration the [GMP](https://gmplib.org/) library might also be needed.
 
 ## Presets
 
-Presets are predefined configurations that match common targets relevant in practice. Presets were not designed to provide full configurations or to fix bad ones, but only to override some of the defaults and facilitate the build process. In the steps below, replace `<version>` by the release version.
+Presets are predefined configurations that match common targets relevant in practice. Presets were not designed to provide full configurations or to fix bad ones, but only to override some of the defaults and facilitate the build process for well-known parameters. In the steps below, replace `<version>` by the release version.
 
 First of all, extract the RELIC release archive:
 
