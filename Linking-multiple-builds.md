@@ -22,7 +22,7 @@ Each configuration assigns a different LABEL, which serves as a prefix for renam
 
 ## Compiling and linking your code
 
-Test files can be found [here](https://github.com/relic-toolkit/relic/wiki/test1.c), [https://github.com/relic-toolkit/relic/wiki/test2.c](here) and [there](https://github.com/relic-toolkit/relic/wiki/test.c).
+Test files can be found [here](https://github.com/relic-toolkit/relic/wiki/test1.c), [here](https://github.com/relic-toolkit/relic/wiki/test2.c) and [there](https://github.com/relic-toolkit/relic/wiki/test.c).
 Now, compile each of the test files using a different configuration:
 
     gcc -c test1.c -o test1.o -I /usr/local/include/relic_type1
