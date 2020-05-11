@@ -14,7 +14,7 @@ First, configure and build the different presets attached in three different fol
 
     mkdir target-type3; cd target-type3
     cmake -DLABEL=type3 .
-    ../preset/x64-pbc-bls381.sh ../
+    ../preset/x64-pbc-bls12-381.sh ../
     make
     make install; cd ..
 
