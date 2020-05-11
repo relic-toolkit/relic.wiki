@@ -1,6 +1,6 @@
 You might need to link different versions of the RELIC library using different configurations, for example when you need multiple curves simultaneously or support different security levels. RELIC includes a LABEL configuration that helps making this possible.
 
-In the example below, RELIC will be built to support both asymmetric pairings at two security levels, but the same procedure should work with different presets.
+In the example below, RELIC will be built to support both symmetric and asymmetric pairings at two security levels, but the same procedure should work with different presets.
 
 ## Configuration and build process
 
@@ -18,12 +18,11 @@ First, configure and build the different presets attached in three different fol
     make
     make install; cd ..
 
-Each configuration assigns a different LABEL, which serves as a prefix for renaming all library functions through macros in header relic_label.h, avoiding any symbol clashes. Note that the library can now also be installed, and different configurations should not overwrite each other. I'm using LABEL=lo for 254-bit BN curves, and LABEL=hi for 381-bit BLS12 curves.
+Each configuration assigns a different LABEL, which serves as a prefix for renaming all library functions through macros in header relic_label.h, avoiding any symbol clashes. Note that the library can now also be installed, and different configurations should not overwrite each other. I'm using `LABEL=type1` for supersingular curves, and `LABEL=type3` for 381-bit BLS12 curves.
 
 ## Compiling and linking your code
 
-Test files can be found [here](https://github.com/relic-toolkit/relic/wiki/test1.c), [here](https://github.com/relic-toolkit/relic/wiki/test2.c) and [there](https://github.com/relic-toolkit/relic/wiki/test.c).
-Now, compile each of the test files using a different configuration:
+Test files can be found inside de `demo/link-test` folder, together with a `Makefile`. Now, compile each of the test files using a different configuration:
 
     gcc -c test1.c -o test1.o -I /usr/local/include/relic_type1
     gcc -c test2.c -o test2.o -I /usr/local/include/relic_type3
