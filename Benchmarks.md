@@ -1,4 +1,4 @@
-RELIC supports a number of pairing-friendly curves at multiple security levels.
+RELIC supports a number of pairing-friendly curves at multiple security levels, several of them with x64 Assembly acceleration.
 
 Benchmarking figures in thousands of cycles collected from an Intel Core i7-6700K Skylake running at 4GHz can be found below (HyperThreading and TurboBoost disabled). For each group, the fastest GLV/GLS scalar decomposition method was used, together with NAF windowing.
 
