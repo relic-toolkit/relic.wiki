@@ -10,4 +10,4 @@ Benchmarking figures in thousands of cycles collected from an Intel Core i7-6700
 | Membership Test in GT           | 316    | 683       | -         | 2483      |
 | e(P,Q)               | 1086   | 3255      | 3187      | 16807     |
 | Miller Loop          | 641    | 1469      | 1446      | 5940      |
-| FInal Exponentiation | 445    | 1786      | 1741      | 10867     |
+| Final Exponentiation | 445    | 1786      | 1741      | 10867     |
