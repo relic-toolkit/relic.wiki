@@ -1,6 +1,6 @@
 RELIC supports a number of pairing-friendly curves at multiple security levels.
 
-Benchmarking figures in thousands of cycles collected from an Intel Core i7-6700K Skylake running at 4GHz can be found below (HyperThreading and TurboBoost disabled).
+Benchmarking figures in thousands of cycles collected from an Intel Core i7-6700K Skylake running at 4GHz can be found below (HyperThreading and TurboBoost disabled). For each group, the fastest GLV/GLS scalar decomposition method was used, together with NAF windowing.
 
 | Operation \ Curve    | BN-254 | BLS12-381 | BLS12-383 | BLS24-509 |
 |----------------------|--------|-----------|-----------|-----------|
