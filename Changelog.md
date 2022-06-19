@@ -1,3 +1,15 @@
+### Release 0.6.0
+* Implemented faster subgroup membership tests for pairing-friendly curves
+* Added const correctness to the whole library
+* New pairing-friendly curves (BLS24 family)
+* Improved multithreading support
+* Added several laconic Private Set Intersection (PSI) protocols from https://eprint.iacr.org/2022/529
+* Added Extendable (Threshold) Ring Signature Protocols from https://eprint.iacr.org/2021/1240
+* Added pairing delegation protocols from https://eprint.iacr.org/2021/1029
+* Added Bernstein-Yang constant-time field inversion protocol as described in https://eprint.iacr.org/2021/549
+* Added Shamir's secret sharing and triples for MPC in pairing groups as in https://eprint.iacr.org/2020/691
+* Many other fixes and improvements
+
 ### Release 0.5.0
 * Added multiple protocols for linearly homomorphic signatures.
 * New pairing-friendly curves (BLS12, Cocks-Pinch with k = 8, BLS48, KSS54).
